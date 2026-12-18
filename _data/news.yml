@@ -1,4 +1,10 @@
 # Newest first. `text` is Markdown. The About page shows the first `news_limit` items (set in _pages/about.md).
+- date: Dec 2026
+  text: >-
+    Paper accepted at ICLR 2027:
+    [Amortized Off-Policy Evaluation for LLMs](/publications/#choi2026amortized).
+- date: Dec 2026
+  text: Two papers accepted at AAAI 2027 workshops.
 - date: Nov 2026
   text: Reviewed for *Nature*.
 - date: Oct 2026
